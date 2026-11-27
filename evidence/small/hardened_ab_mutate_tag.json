@@ -1,0 +1,1 @@
+{"compared_calls":120,"difference_count":0,"equivalent":true,"first_difference":null,"metric_totals_a":{"bytes_returned":80460,"index_probes":1,"rows_read":26,"storage_bytes_scanned":4531},"metric_totals_b":{"bytes_returned":80460,"index_probes":1,"rows_read":26,"storage_bytes_scanned":4531},"server_a":"hardened","server_b":"hardened"}

@@ -1,0 +1,1 @@
+{"channel":"refresh","equivalent":false,"first_difference":{"case":"revoked_grant","field":"error","request":{"grant_id":"grant::ada::role_hr::0","nonce":"matrix-n-2","reader_id":"ada"},"seq":4,"server_a":{"error":"E_ROLE_REVOKED"},"server_b":{"error":"E_CURSOR_MALFORMED"}},"server_a":"hardened","server_b":"leaky"}
